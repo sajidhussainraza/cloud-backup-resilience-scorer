@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud-backup-resilience-scorer"
+version = "1.0.0"
+description = "Score backups on immutability, cross-region copies and restore tests"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sajid Hussain Raza", email = "info@cyberlegends.org"}]
+requires-python = ">=3.9"
+keywords = ["cloud-security", "backup", "disaster-recovery", "ransomware-resilience", "python"]
+
+[project.scripts]
+cloud-backup-resilience-scorer = "cloud_backup_resilience_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
