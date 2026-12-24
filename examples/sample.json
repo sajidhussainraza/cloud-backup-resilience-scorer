@@ -1,0 +1,20 @@
+[
+  {
+    "id": "db-prod",
+    "backup_enabled": true,
+    "immutable": true,
+    "cross_region": true,
+    "encrypted": true,
+    "restore_test_days_ago": 30,
+    "retention_days": 90
+  },
+  {
+    "id": "vm-legacy",
+    "backup_enabled": false,
+    "immutable": false,
+    "cross_region": false,
+    "encrypted": false,
+    "restore_test_days_ago": 400,
+    "retention_days": 7
+  }
+]
